@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport & Delivery App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>Transport & Delivery Service</h1>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="#ride">Ride</a>
+        <a href="#delivery">Delivery</a>
+        <a href="driver.html">Driver</a>
+    </nav>
+</header>
+
+
+<section id="hero" class="section hero">
+    <h2>Your Ride & Delivery Partner</h2>
+    <p>Fast, reliable transport and delivery service in Addis Ababa.</p>
+</section>
+
+<!-- RIDE BOOKING -->
+<section id="ride" class="section">
+    <h2>Book a Ride</h2>
+
+    <label>Pickup Location</label>
+    <select id="pickup">
+        <option value="">Select pickup</option>
+        <option>Bole</option>
+        <option>Piassa</option>
+        <option>4 Kilo</option>
+        <option>CMC</option>
+        <option>Sar Bet</option>
+        <option>Mexico</option>
+        <option>Saris</option>
+        <option>Summit</option>
+        <option>Goro</option>
+    </select>
+
+    <label>Destination</label>
+    <select id="destination">
+        <option value="">Select destination</option>
+        <option>Bole</option>
+        <option>Piassa</option>
+        <option>4 Kilo</option>
+        <option>CMC</option>
+        <option>Sar Bet</option>
+        <option>Mexico</option>
+        <option>Saris</option>
+        <option>Summit</option>
+        <option>Goro</option>
+    </select>
+
+    <button onclick="bookRide()">Book Ride</button>
+    <p id="ride-status" class="status"></p>
+</section>
+
+<!-- DELIVERY SECTION -->
+<section id="delivery" class="section">
+    <h2>Send a Delivery</h2>
+
+    <label>Pickup Location</label>
+    <select id="delivery-pickup">
+        <option value="">Select pickup</option>
+        <option>Bole</option>
+        <option>Piassa</option>
+        <option>4 Kilo</option>
+        <option>CMC</option>
+        <option>Sar Bet</option>
+        <option>Mexico</option>
+        <option>Saris</option>
+        <option>Summit</option>
+        <option>Goro</option>
+    </select>
+
+    <label>Destination</label>
+    <select id="delivery-drop">
+        <option value="">Select destination</option>
+        <option>Bole</option>
+        <option>Piassa</option>
+        <option>4 Kilo</option>
+        <option>CMC</option>
+        <option>Sar Bet</option>
+        <option>Mexico</option>
+        <option>Saris</option>
+        <option>Summit</option>
+        <option>Goro</option>
+    </select>
+
+    <input type="text" id="package" placeholder="Package Details">
+
+    <button onclick="sendDelivery()">Send Delivery</button>
+    <p id="delivery-status" class="status"></p>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h3 id="modal-title"></h3>
+        <p id="modal-text"></p>
+        <button onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
